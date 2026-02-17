@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "snippet-mcp": {
+      "command": "node",
+      "args": ["/Users/carolineclark/mcp-projects/snippet-mcp/index.js"]
+    }
+  }
+}
+

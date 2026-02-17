@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -c:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "snippet-mcp"
+  ],
+  "enableAllProjectMcpServers": true
+}
